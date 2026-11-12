@@ -1,0 +1,18 @@
+{
+  "inscripciones": [
+    {
+      "id": "1",
+      "nombre": "Lucía",
+      "email": "lucia@example.com",
+      "libro": "La isla del tesoro",
+      "genero": "Aventuras"
+    },
+    {
+      "id": "2",
+      "nombre": "Marcos",
+      "email": "marcos@example.com",
+      "libro": "El sabueso de los Baskerville",
+      "genero": "Misterio"
+    }
+  ]
+}
