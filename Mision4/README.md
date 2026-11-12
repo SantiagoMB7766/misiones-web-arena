@@ -14,7 +14,7 @@ Los datos se guardan en `db.json` con JSON Server. Es una API de prueba que func
 ## Tecnologías utilizadas
 
 - React y Vite: para montar la página y sus componentes.
-- **React Hook Form: para recoger los valores del formulario con `register` y `handleSubmit`.
+- React Hook Form: para recoger los valores del formulario con `register` y `handleSubmit`.
 - Zod: para comprobar los datos y mostrar errores personalizados.
 - TanStack Query v5: para cargar las inscripciones con `useQuery` y guardarlas con `useMutation`.
 - JSON Server: para tener una API local con GET y POST.
