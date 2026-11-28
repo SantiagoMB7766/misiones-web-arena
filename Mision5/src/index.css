@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-paper: #f5f4ed;
+  --color-surface: #ffffff;
+  --color-ink: #202d26;
+  --color-muted: #526157;
+  --color-line: #d6ddd1;
+  --color-pine: #28553f;
+  --color-pine-deep: #173c2b;
+  --color-lime: #d9ed9c;
+  --color-night: #14221c;
+  --color-night-panel: #1e3027;
+  --color-night-line: #405448;
+  --color-mist: #b9cbbf;
+  --color-map: #e6e9d7;
+  --color-map-line: #a0ad8c;
+  --color-map-night: #293d30;
+  --color-map-night-line: #59705d;
+  --font-display: Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: system-ui, sans-serif;
+  --spacing: 0.25rem;
+  --spacing-section: 4rem;
+  --radius-panel: 1.5rem;
+  --animate-enter: enter 650ms ease-out both;
+
+  @keyframes enter {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  html { color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  :focus-visible {
+    outline: 2px solid var(--color-pine);
+    outline-offset: 4px;
+  }
+  .dark :focus-visible { outline-color: var(--color-lime); }
+}
