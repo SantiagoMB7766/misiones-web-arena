@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pino: #28553f;
+  --color-papel: #f5f5ee;
+}
