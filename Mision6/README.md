@@ -35,7 +35,6 @@ Preguntas de apoyo propuestas para entender y revisar el proyecto:
 13. ¿Cómo uso notFound()?
 14. ¿Para qué sirve error.tsx?
 
-La revisión local comprueba la sintaxis TypeScript y el comportamiento del acceso a datos y del handler GET. La instalación y la compilación completa de Next.js quedan pendientes de comprobar en el ordenador del estudiante por falta de acceso a npm en el entorno de revisión.
 
 ## Autopsia
 
