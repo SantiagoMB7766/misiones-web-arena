@@ -1,0 +1,5 @@
+[
+  { "slug": "bosque", "nombre": "Paseo por el bosque", "distancia": 4, "dificultad": "Fácil", "duracion": "1 h", "descripcion": "Un recorrido corto por un sendero arbolado." },
+  { "slug": "lago", "nombre": "Vuelta al lago", "distancia": 8, "dificultad": "Media", "duracion": "2 h", "descripcion": "Un camino circular junto al agua con pequeñas subidas." },
+  { "slug": "mirador", "nombre": "Subida al mirador", "distancia": 12, "dificultad": "Alta", "duracion": "4 h", "descripcion": "Una subida larga hasta un mirador en la montaña." }
+]
