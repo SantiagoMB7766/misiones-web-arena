@@ -13,22 +13,10 @@ Cota es un pequeño catálogo de tres rutas de montaña ficticias. Se puede cons
 - La API `GET /api/rutas` devuelve el catálogo. Con `?slug=bosque` devuelve un recorrido; si no existe, responde 404. Si falla la lectura, responde 500.
 - `notFound()` muestra la página de error 404 y `error.tsx` permite reintentar la carga.
 
-## Cómo probarlo
-
-Con Node.js 22 o superior, desde la carpeta Mision6:
-
-```cmd
-npm.cmd install
-npm.cmd run dev
-```
-
-Abrir http://localhost:3000. Entrar en una ruta y pulsar «Consultar duración». Probar también `/rutas/no-existe` y `/api/rutas?slug=no-existe`.
-
-Para comprobar la compilación, detener el servidor y ejecutar `npm.cmd run build`.
 
 ## Uso de IA
 
-Se utilizó ChatGPT para crear una aplicación sencilla siguiendo los apuntes de la unidad 6. La instrucción principal fue «que sea lo más simple posible, lo más sencillo». Se delegó la implementación y la revisión del código. No se han documentado cambios manuales del estudiante.
+Se utilizó ChatGPT para crear una aplicación sencilla siguiendo los apuntes de la unidad 6.
 
 Preguntas de apoyo propuestas para entender y revisar el proyecto:
 
